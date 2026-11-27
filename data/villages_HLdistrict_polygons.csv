@@ -1,0 +1,56 @@
+﻿villagename,villagecode,Communal,Area(ha),_Tông / Canton,_Type,_Dominant activity,_Dominant activity %,_Secondary activity,_Secondary Activity %,_Tertiary activity,_Tertiary activity  %,_Quarternary activity,_Quarternary activity %,_n occupations,_tt hh,_Total pop,Administration,Agriculture & Extraction,Construction Workers,Craft Production,Food Production,Other/No Occupation,Police & Military,Ritual & Religious,"Services (Urban, Personal, Transport)",Trade & Retail (Small Commerce),Wage Labor,Special activity
+LÃNG YÊN,LANGYEN,100,13.45,Thanh Nhàn,Mixed diversified village,Trading / commerce,41,Masonry,27,Day laboring,27,Rice farming,9,5,44,246,0,4,12,0,0,0,1,0,0,18,9,Mason 12
+LINH QUANG,LINHQUANG,90,13.96,Vĩnh An/Yên,Mixed diversified village,Market gardening,44,Repairman,17,Trading / commerce,17,Day laboring,11,5,18,164,0,8,0,0,0,0,0,0,5,3,2,
+THỊNH HÀO,THINHHAO,60,109.49,An/Yên Hà,Mixed diversified village,Day laboring,49,Rice farming,28,Trading / commerce,10,Fishing,6,8,193,1154,0,65,12,0,0,1,0,0,0,20,95,
+TAM XA,TAMXA,100,284.51,Phúc Lâm,Riverine village,Riverbank cultivation,92,,,,,,,2,260,1442,0,250,0,0,0,0,0,0,0,0,10,
+TAM LẠC,TAMLAC,0,11.8,Phúc Lâm,Riverine village,Riverbank cultivation,97,,,,,,,2,30,158,0,29,0,0,0,1,0,0,0,0,0,
+YÊN PHỤ,YENPHU,90,38.28,Thượng,Mixed diversified village,Trading / commerce,42,Masonry,29,Fishing,16,Market gardening,12,5,180,987,0,49,53,0,0,0,0,0,2,76,0,Mason 53
+NGHI TÀM,NGHITAM,8,30.82,Thượng,Mixed diversified village,Trading / commerce,49,Flower selling,23,Fishing,14,Market gardening,14,4,71,387,0,20,0,0,0,0,0,0,0,51,0,
+TÂY HỒ,TAYHO,90,56.66,Thượng,Craft production village,Thread making,44,Trading / commerce,24,Rice farming,10,Fishing,8,11,141,931,10,25,1,62,0,1,0,0,8,34,0,
+QUÁN LA XÃ,QUANLAXA,0,45.81,Thượng,Agrarian village,Rice farming,100,,,,,,,1,66,323,0,66,0,0,0,0,0,0,0,0,0,
+QUẢNG BÁ,QUANGBO,100,96.82,Thượng,Mixed diversified village,Rice farming,65,Silkworm breeding,24,Fishing,23,Trading / commerce,8,7,103,843,0,91,1,0,0,0,0,0,3,8,0,
+CÔNG VỊ,CONGVI,0,26.53,Nội,Labor-supplying village,Day laboring,56,Rice farming,47,,,,,2,32,213,0,15,0,0,0,0,0,0,0,0,17,
+LIÊU GIAI,LIEUGIAI,100,38.41,Nội,Agrarian village,Rice farming,83,Day laboring,170,,,,,2,53,293,0,44,0,0,0,0,0,0,0,0,9,
+KIM MÃ,KIMMA,100,41.4,Nội,Mixed diversified village,Masonry,35,Day laboring,27,Rice farming,16,Trading / commerce,15,6,94,592,0,15,34,6,0,0,0,0,0,14,25,Mason 33
+VĨNH PHÚC,VINHPHUC,100,40.72,Nội,Agrarian village,Rice farming,78,Day laboring,22,,,,,2,97,573,0,76,0,0,0,0,0,0,0,0,21,
+XUÂN TẢO SƠ,XUANTAOSO,0,112.82,Trung,Agrarian village,Rice farming,100,,,,,,,1,134,688,0,134,0,0,0,0,0,0,0,0,0,
+ĐÔNG XÃ,DONGXA,0,10.95,Trung,Craft production village,Paper-making,100,,,,,,,1,64,516,0,0,0,64,0,0,0,0,0,0,0,
+ĐẠI YÊN,DAIYEN,90,22.94,Nội,Agrarian village,Rice farming,54,Day laboring,33,Masonry,13,,,3,64,334,0,35,8,0,0,0,0,0,0,0,21,
+THỤY KHUÊ,THUYKHUE,8,38.16,Trung,Labor-supplying village,Day laboring,100,,,,,,,1,211,1169,0,0,0,0,0,0,0,0,0,0,211,
+HỒ KHẨU,HOKHAU,8,35.66,,,,,,,,,,,,,,,,,,,,,,,,,
+VÕNG THỊ,VONGTHI,8,14.36,Trung,Mixed diversified village,Day laboring,37,Trading / commerce,31,Carpentry,23,Rice farming,6,5,35,251,0,2,9,0,0,0,0,0,0,11,13,
+TRÍCH SÀI,TRICHSAI,8,20.3,Trung,Craft production village,Silk thread-making,67,Silk loom weaving,27,,,,,4,140,773,0,4,0,132,0,0,0,0,0,4,0,
+YÊN THÁI,YENTHAI,100,13.7,Trung,Craft production village,Day laboring,71,Paper making,21,,,,,10,295,1583,4,0,1,61,0,0,0,0,2,18,209,
+PHƯƠNG LIỆT,PHUONGLIET,0,139.1,Hoàng Mai,Agrarian village,Rice farming,98,,,,,,,2,125,692,0,122,3,0,0,0,0,0,0,0,0,
+KIM LIÊN,KIMLIEN,90,68,Kim Liên,Urban service village,Barber,66,Rice farming,11,,,,,18,283,1531,0,47,1,16,1,0,1,0,190,21,6,Barber 187
+XÃ ĐÀN,XADAN,60,23.27,Vĩnh An/Yên,Mixed diversified village,Masonry,23,Day laboring,23,Trading / commerce,17,Tailor,6,8,35,176,0,0,15,2,0,0,0,1,3,6,8,Mason 15
+THỔ QUAN,THOQUAN,60,25.77,Vĩnh An/Yên,Mixed diversified village,Rice farming,46,Trading / commerce,9,Masonry,8,,,9,66,468,0,30,6,4,0,0,0,0,0,6,20,
+THỦ LỆ,THULE,90,27.6,Nội,Labor-supplying supplying village,Day laboring,76,Masonry,9,Rice farming,6,,,8,112,605,0,7,10,1,2,0,0,0,0,7,85,Mason 10
+KHƯƠNG TRUNG,KHUONGTRUNG,0,124.6,Hoàng Mai,Labor-supplying village,Day laboring,59,Rice farming,25,Trading / commerce,14,,,4,194,1103,0,47,6,0,0,0,0,0,0,27,114,
+TRUNG TỰ,TRUNGTU,60,16.79,Kim Liên,Mixed diversified village,Rice farming,48,Blacksmithing,32,Trading / commerce,17,,,5,87,546,0,43,0,29,0,0,0,0,0,15,0,
+BẠCH MAI,BACHMAI,8,152.2,Kim Liên,Commercial village,Trading / commerce,77,Farming,20,Day laboring,3,,,3,176,1277,0,35,0,0,0,0,0,0,0,135,6,
+NAM ĐỒNG,NAMDONG,89,28.79,An/Yên Hà,Labor-supplying village,Day laboring,67,Rice farming,15,Masonry,9,Tinsmithing,5,6,82,532,0,12,11,4,0,0,0,0,0,0,55,
+KHƯƠNG THƯỢNG,KHUONGTHUONG,60,107.53,An/Yên Hà,Labor-supplying village,Day laboring,51,Rice farming,37,Trading / commerce,11,,,5,342,1777,0,127,3,0,0,0,0,0,2,36,174,
+YÊN HÒA,YENHOA,0,40.72,,,,,,,,,,,,,,,,,,,,,,,,,
+GIẢNG VÕ,GIANGVO,100,82.33,Nội,Agrarian village,Rice farming,71,Day laboring,28,,,,,4,149,819,0,106,0,0,0,0,0,1,0,1,41,
+THÁI HÀ ẤP,THAIHAAP,100,204.67,An/Yên Hà,Mixed diversified village,Trading / commerce,43,Rice farming,24,Day laboring,17,Performer (singing),11,5,81,536,4,19,0,0,0,0,0,0,9,35,14,
+YÊN LÃNG,YENLANG,90,240.49,An/Yên Hà,Mixed diversified village,Rice farming,48,Market gardening,29,Day laboring,13,Trading / commerce,5,7,360,1186,3,279,0,0,0,5,0,0,7,18,48,
+MỸ ĐỨC,MYDUC,90,13.03,Vĩnh An/Yên,Commercial village,Trading / commerce,73,Rice farming,12,Day laboring,5,,,6,77,484,2,12,3,0,0,0,0,0,0,56,4,
+TRUNG PHỤNG,TRUNGPHUNG,90,21.09,Vĩnh An/Yên,Mixed diversified village,Day laboring,37,Flower selling,19,Blacksmithing,13,Rice farming,12,9,78,469,0,9,7,18,0,0,0,0,0,15,29,
+VĨNH TUY,VINHTUY,0,178.21,Hoàng Mai,Agrarian village,Rice farming,52,Day laboring,44,,,,,4,363,1197,0,203,2,0,0,0,0,0,0,0,158,
+MAI ĐỘNG,MAIDONG,0,154.49,Hoàng Mai,Mixed diversified village,Rice farming,38,Rickshaw pulling,31,Tofu-making,22,Day laboring,5,8,175,930,0,67,0,0,39,2,2,0,55,1,9,Rickshaw puller 54
+HOÀNG MAI,HOANGMAI,0,270.03,Hoàng Mai,Labor-supplying village,Day laboring,63,Rice farming,23,Trading / commerce,12,,,5,518,3180,0,121,3,0,0,3,0,0,0,64,327,
+THANH NHÀN,THANHNHAN,60,9.06,Thanh Nhàn,Commercial village,Trading / commerce,50,Rice farming,39, null,,,,5,26,254,0,10,2,0,0,0,0,0,0,13,1,
+QUỲNH LÔI,QUYNHLOI,90,143.82,Kim Liên,Agrarian village,Rice farming,62,Day laboring,19,French administration employee,5,,,8,197,1134,10,123,6,1,0,0,1,0,0,18,38,
+NGỌC HÀ,NGOCHA,90,55.52,Nội,Mixed diversified village,Flower selling,44,Masonry,36,Rice farming,20,,,3,117,670,0,23,42,0,0,0,0,0,0,52,0,Mason 42
+NHẬT TÂN,NHATTAN,90,205.86,Thượng,Agrarian village,Flower/tree cultivation,64,Day laboring,14,Trading / commerce,12,Rice farming,11,4,346,2030,0,259,0,0,0,0,0,0,0,40,47,
+TƯ CHÂU,TUCHAU,0,195.37,,,,,,,,,,,,,,,,,,,,,,,,,
+VĂN CHƯƠNG,VANCHUONG,60,26.21,,,,,,,,,,,,,,,,,,,,,,,,,
+LƯƠNG YÊN,LUONGYEN,90,78.7,Thanh Nhàn,Agrarian village,Rice farming,50,Day laboring,23,Masonry,18,Trading / commerce,9,4,22,156,0,11,4,0,0,0,0,0,0,2,5,
+LẠC TRUNG,LACTRUNG,60,29.65,Thanh Nhàn,Labor-supplying village,Day laboring,52,Rice farming,33,Masonry,11,,,4,97,606,0,32,11,0,0,0,0,0,0,4,50,Mason 11
+NHƯỢC CÔNG,NHUOCCONG,0,5.8,An/Yên Hà,Labor-supplying village,Day laboring,77,Rice farming,14,Interpreter,5,,,5,58,299,4,8,0,0,0,1,0,0,0,0,45,
+NGỌC KHÁNH,NGOCKHANH,100,36.45,Nội,Agrarian village,Rice farming,64,Fishing,23,Rickshaw pulling,9,Day laboring,5,4,22,89,0,19,0,0,0,0,0,0,2,0,1,
+VẠN PHÚC,VANPHUC,100,111.24,Nội,Labor-supplying village,Day laboring,76,Rice farming,14,Masonry,6,,,4,212,1169,0,30,17,0,0,0,0,0,5,0,160,Mason 17
+HỮU TIỆP,HUUTIEP,,6.37,Nội,Construction village,Masonry,62,Day laboring,29,Flower selling,9,,,3,59,384,0,0,37,0,0,0,0,0,0,5,17,Mason 37
+XUÂN BIỂU,XUANBIEU,,0.35,Nội,Construction village,Masonry,69,Trading / commerce,23,,,,,4,26,155,0,0,18,0,0,0,1,0,1,6,0,Mason 18
+THỊNH QUANG,THINHQUANG,90,30.15,An/Yên Hà,Urban service village,Barbering,57,Trading / commerce,32,Rice farming,9,,,6,127,670,1,11,0,0,0,0,0,0,75,40,0,Barber 72
